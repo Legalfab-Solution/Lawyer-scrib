@@ -1,5 +1,5 @@
 ---
-name: LawyerScrib
+name: lawyerscrib
 version: 1.0.0
 description: |
   Supprime les traces d'écriture IA dans les textes juridiques français (conclusions,
