@@ -102,6 +102,10 @@ Il inclut une **passe finale « anti-IA »** : repérer ce qui trahit encore l�
 **Après (humanisé) :**
 > La clause de non-concurrence est nulle faute de contrepartie financière, condition que la chambre sociale exige depuis 2002 (Cass. soc., 10 juill. 2002, n° 00-45.135). La nullité est relative : votre client peut s'en prévaloir ou y renoncer. S'il entend se réinstaller immédiatement, une lettre de renonciation adressée à l'employeur avant la fin du préavis est suffisante.
 
+## Personnalisation
+
+Pour adapter le skill à votre style juridique (registre, formules, types de documents) : voir le **[Guide de personnalisation](GUIDE_PERSONNALISATION.md)**, qui détaille les concepts clés et propose des modèles de règles.
+
 ## Références
 
 - [Humanizer](https://github.com/blader/humanizer) – skill source (anglais, usage général)
