@@ -113,4 +113,4 @@ Il inclut une **passe finale « anti-IA »** : repérer ce qui trahit encore l�
 
 ## Licence
 
-MIT
+MIT © LegalFab

@@ -50,4 +50,4 @@ cp SKILL.md ~/.cursor/skills/lawyerscrib/
 
 ## Licence
 
-MIT
+MIT © LegalFab
